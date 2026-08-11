@@ -1,0 +1,108 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nosenv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.nox/
+cov-int/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.flatpak-builder/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Sphinx documentation
+doc/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Custom local credentials and configurations
+.cdsapirc
+credentials.json
+secrets.json
+
+# Large datasets and raw files
+*.nc
+*.grib
+*.grib2
+*.csv
+*.xlsx
+!data/README.md
+!01_WindScope_ERA5/data/README.md
+!02_Korea_Wind_Power_EDA/data/README.md
+!01_WindScope_ERA5/outputs/*.png
+!02_Korea_Wind_Power_EDA/outputs/*.png
+!03_Forecasting_And_Model_Evaluation/outputs/*.png
+!04_ECMWF_Live_Forecast/outputs/*.png
+!05_Internship_Reports/reports/*.pdf
+!docs/*.md
+
+# OS specific files
+.DS_Store
+Thumbs.db

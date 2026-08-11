@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+seaborn
+xarray
+netCDF4
+cdsapi
+ecmwf-opendata
+scikit-learn
+statsmodels
+scipy
+tensorflow
+keras
+ipykernel
+jupyter
